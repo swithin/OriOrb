@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Homepage</title>
+    <style>
+        /* Basic Reset and Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            overflow: auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        h1, h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        /* Color Schemes for Sections */
+        .section-primary {
+            background-color: #007bff; /* Blue */
+            color: #fff;
+        }
+
+        .section-light {
+            background-color: #f8f9fa; /* Light Gray */
+            color: #333;
+        }
+
+        .section-dark {
+            background-color: #343a40; /* Dark Gray */
+            color: #fff;
+        }
+
+        .section-accent {
+            background-color: #28a745; /* Green */
+            color: #fff;
+        }
+
+        /* Navigation Styling */
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 5px 15px;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #007bff;
+            border-radius: 4px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Optional: Add smooth scrolling with a CSS pseudo-class */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Section -->
+<nav>
+    <div class="container">
+        <div class="logo">ElegantSite</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Home Section (Primary Color) -->
+<header id="home" class="section section-primary">
+    <div class="container">
+        <h1>Welcome to Our Elegant Homepage</h1>
+        <p>A simple and clean design using colored sections to break up content.</p>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</header>
+
+<!-- About Section (Light Color) -->
+<section id="about" class="section section-light">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>We provide modern solutions for your everyday needs. Our approach is minimalist and effective, focusing on user experience and clean design.</p>
+    </div>
+</section>
+
+<!-- Services Section (Dark Color) -->
+<section id="services" class="section section-dark">
+    <div class="container">
+        <h2>Our Services</h2>
+        <p>From web design to consulting, we offer a range of services tailored to meet your goals.</p>
+    </div>
+</section>
+
+<!-- Contact Section (Accent Color) -->
+<section id="contact" class="section section-accent">
+    <div class="container">
+        <h2>Get In Touch</h2>
+        <p>Ready to start your project? Contact us today to discuss how we can help.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 ElegantSite. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
